@@ -1,59 +1,37 @@
-# 🩺 Doctor CV Format Bangladesh | ডাক্তার সিভি ফরম্যাট
+# Doctor CV Format Bangladesh — ডাক্তার সিভি ফরম্যাট
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-CV%20Format-green) ![Bangla + English](https://img.shields.io/badge/Language-Bangla%20%2B%20English-blue) ![README Only](https://img.shields.io/badge/Repo-README%20Only-orange) ![No Source Code](https://img.shields.io/badge/Source%20Code-None-red)
+ডাক্তার বা মেডিকেল অফিসার পদের CV-তে **BMDC রেজিস্ট্রেশন নম্বর**, MBBS, internship ও emergency duty-র অভিজ্ঞতা স্পষ্টভাবে থাকা জরুরি। এই গাইডে **doctor CV format**-এর কাঠামো, নমুনা summary ও টিপস দেওয়া হলো।
 
-**Doctor CV Format Bangladesh** by **Easy CV BD** helps doctor and medical officer job seekers make a professional CV with format guidance, sample summary lines, and tips in Bangla and English.
+👉 **[বিস্তারিত doctor CV গাইড পড়ুন](https://easycvbd.com/blog-details.php?slug=doctor-cv-format)** · [CV তৈরি করুন](https://easycvbd.com/resume)
 
-**ডাক্তার সিভি ফরম্যাট** — **Easy CV BD**-এর এই গাইড ডাক্তার ও মেডিকেল অফিসার চাকরিপ্রার্থীদের পেশাদার CV তৈরিতে ফরম্যাট নির্দেশনা, নমুনা সামারি লাইন ও টিপস বাংলা ও ইংরেজিতে দেয়।
+## CV-তে যা যা থাকবে
 
-> 📌 **Public demo / SEO guide only.** This repository contains a README only — no main code, no source code, and no copied site code or full blog article.
-> 📌 **শুধু পাবলিক ডেমো / SEO গাইড।** এই রিপোতে শুধু README আছে — কোনো মূল কোড, সোর্স কোড বা সাইটের কপি করা কোড/পুরো ব্লগ আর্টিকেল নেই।
+- **ব্যক্তিগত তথ্য ও BMDC নম্বর** — নাম, যোগাযোগ ও রেজিস্ট্রেশন নম্বর
+- **Career objective** — চিকিৎসা সেবার জন্য নির্দিষ্ট লক্ষ্য
+- **শিক্ষা ও প্রশিক্ষণ** — MBBS, internship ও স্নাতকোত্তর প্রশিক্ষণ
+- **কাজের অভিজ্ঞতা** — হাসপাতাল, ক্লিনিক ও emergency duty; দায়িত্বসহ
+- **Skills** — patient care, diagnosis ও emergency management
 
-## 🔗 Links / লিংক
+## নমুনা summary
 
-| Page | Link |
-|---|---|
-| 🩺 Live Doctor CV Format Guide | https://easycvbd.com/blog-details.php?slug=doctor-cv-format |
-| 📝 Make Your CV Free | https://easycvbd.com/resume |
-| 📰 All CV Tips Blog | https://easycvbd.com/blog.php |
-| 🏠 Easy CV BD Main Site | https://easycvbd.com/ |
+> Dedicated medical officer with experience in emergency care, patient management, and hospital duty.
 
-## 📋 CV Sections / সিভির অংশ
+নিজের বিভাগ, অভিজ্ঞতার বছর ও বিশেষ দক্ষতা যোগ করে বাক্যটি মানিয়ে নিন।
 
-| English | বাংলা |
-|---|---|
-| Personal information, BMDC registration number | ব্যক্তিগত তথ্য, BMDC রেজিস্ট্রেশন নম্বর |
-| Career objective for medical service | চিকিৎসা সেবার জন্য ক্যারিয়ার উদ্দেশ্য |
-| MBBS, internship, and postgraduate training | MBBS, ইন্টার্নশিপ ও স্নাতকোত্তর প্রশিক্ষণ |
-| Work experience: hospital, clinic, emergency duty | কাজের অভিজ্ঞতা: হাসপাতাল, ক্লিনিক, জরুরি ডিউটি |
-| Skills: patient care, diagnosis, emergency management | দক্ষতা: রোগীর সেবা, রোগ নির্ণয়, জরুরি ব্যবস্থাপনা |
+## ভালো doctor CV-র টিপস
 
-## ✍️ Sample Summary / নমুনা সামারি
+- সবসময় BMDC রেজিস্ট্রেশন নম্বর দিন
+- Internship ও প্রশিক্ষণের হাসপাতালের নাম উল্লেখ করুন
+- Ultrasound বা ICU duty-র মতো বিশেষ দক্ষতা আলাদাভাবে লিখুন
 
-| English | বাংলা |
-|---|---|
-| Dedicated medical officer with experience in emergency care, patient management, and hospital duty. | জরুরি সেবা, রোগী ব্যবস্থাপনা ও হাসপাতাল ডিউটিতে অভিজ্ঞ নিবেদিত মেডিকেল অফিসার। |
+## সাধারণ প্রশ্ন
 
-## 💡 CV Tips / সিভি টিপস
+**সিল ও স্বাক্ষরও লাগবে?**
+[Doctor Seal Maker](https://easycvbd.com/tools/bangladesh-biomedical-signature.php) দিয়ে BMDC নম্বরসহ সিল তৈরি করুন।
 
-| English | বাংলা |
-|---|---|
-| Always add your BMDC registration number. | সবসময় BMDC রেজিস্ট্রেশন নম্বর দিন। |
-| Mention internship and training hospitals. | ইন্টার্নশিপ ও প্রশিক্ষণের হাসপাতাল উল্লেখ করুন। |
-| List special skills like ultrasound or ICU duty. | আল্ট্রাসাউন্ড বা ICU ডিউটির মতো বিশেষ দক্ষতা লিখুন। |
+**CV তৈরি করব কোথায়?**
+[CV Maker](https://easycvbd.com/resume) দিয়ে template বেছে সাজিয়ে PDF download করুন।
 
-## 🖼️ Screenshot / স্ক্রিনশট
+---
 
-Screenshot placeholder — visit the live page above to see the guide. / স্ক্রিনশট প্লেসহোল্ডার — গাইডটি দেখতে উপরের লাইভ পেজে যান।
-
-## 🔑 Keywords / কিওয়ার্ড
-
-doctor cv format bangladesh, doctor resume bd, medical officer cv, ডাক্তার সিভি ফরম্যাট, মেডিকেল অফিসার সিভি, Easy CV BD
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | Answer |
-|---|---|
-| Is this free? / এটি কি ফ্রি? | Yes, make your CV free on Easy CV BD. / হ্যাঁ, Easy CV BD-তে ফ্রি CV তৈরি করুন। |
-| Does this repo contain code? / এই রিপোতে কি কোড আছে? | No, README only. / না, শুধু README। |
-| Where is the full guide? / পুরো গাইড কোথায়? | On the live Easy CV BD blog page above. / উপরের লাইভ Easy CV BD ব্লগ পেজে। |
+*Easy CV BD — doctor CV format, resume ও career tools: [easycvbd.com](https://easycvbd.com/)*
